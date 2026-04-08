@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Secrets
+*.key
+*.pem
+secret.md
+create-repo.py
+
+# Backend dependencies (already in package.json)
+backend/node_modules/
+
+# Frontend build
+frontend/dist/
+frontend/.env*
+frontend/.env.*

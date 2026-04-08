@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "title": "Project 1: Image App",
+    "slug": "project-1-image-app",
+    "description": "This is project 1. A useful tool for developers.",
+    "short_description": "Short description for project 1",
+    "cover_image": "https://picsum.photos/800/600?random=1",
+    "github_url": "https://github.com/user/project-1",
+    "demo_url": "https://demo-1.example.com",
+    "tags": [
+      "productivity",
+      "mobile",
+      "web"
+    ],
+    "technologies": [
+      "Python",
+      "Node.js",
+      "JavaScript"
+    ],
+    "views": 1642,
+    "likes": 346,
+    "favorites": 181,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 2,
+    "title": "Project 2: Music App",
+    "slug": "project-2-music-app",
+    "description": "This is project 2. A useful tool for developers.",
+    "short_description": "Short description for project 2",
+    "cover_image": "https://picsum.photos/800/600?random=2",
+    "github_url": "https://github.com/user/project-2",
+    "demo_url": "https://demo-2.example.com",
+    "tags": [
+      "mobile",
+      "productivity",
+      "development"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "Vue"
+    ],
+    "views": 179,
+    "likes": 486,
+    "favorites": 65,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 3,
+    "title": "Project 3: Code Manager",
+    "slug": "project-3-code-manager",
+    "description": "This is project 3. A useful tool for developers.",
+    "short_description": "Short description for project 3",
+    "cover_image": "https://picsum.photos/800/600?random=3",
+    "github_url": "https://github.com/user/project-3",
+    "demo_url": "https://demo-3.example.com",
+    "tags": [
+      "tools",
+      "web",
+      "desktop"
+    ],
+    "technologies": [
+      "Vue",
+      "Node.js",
+      "JavaScript"
+    ],
+    "views": 648,
+    "likes": 56,
+    "favorites": 10,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 4,
+    "title": "Project 4: Music Manager",
+    "slug": "project-4-music-manager",
+    "description": "This is project 4. A useful tool for developers.",
+    "short_description": "Short description for project 4",
+    "cover_image": "https://picsum.photos/800/600?random=4",
+    "github_url": "https://github.com/user/project-4",
+    "demo_url": "https://demo-4.example.com",
+    "tags": [
+      "mobile",
+      "development",
+      "desktop"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "React"
+    ],
+    "views": 1748,
+    "likes": 468,
+    "favorites": 45,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 5,
+    "title": "Project 5: Music Tool",
+    "slug": "project-5-music-tool",
+    "description": "This is project 5. A useful tool for developers.",
+    "short_description": "Short description for project 5",
+    "cover_image": "https://picsum.photos/800/600?random=5",
+    "github_url": "https://github.com/user/project-5",
+    "demo_url": "https://demo-5.example.com",
+    "tags": [
+      "productivity",
+      "development",
+      "tools"
+    ],
+    "technologies": [
+      "JavaScript",
+      "React",
+      "Vue"
+    ],
+    "views": 9178,
+    "likes": 354,
+    "favorites": 60,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 6,
+    "title": "Project 6: Music App",
+    "slug": "project-6-music-app",
+    "description": "This is project 6. A useful tool for developers.",
+    "short_description": "Short description for project 6",
+    "cover_image": "https://picsum.photos/800/600?random=6",
+    "github_url": "https://github.com/user/project-6",
+    "demo_url": "https://demo-6.example.com",
+    "tags": [
+      "tools",
+      "web",
+      "development"
+    ],
+    "technologies": [
+      "Node.js",
+      "React",
+      "Vue"
+    ],
+    "views": 6730,
+    "likes": 52,
+    "favorites": 42,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 7,
+    "title": "Project 7: Code App",
+    "slug": "project-7-code-app",
+    "description": "This is project 7. A useful tool for developers.",
+    "short_description": "Short description for project 7",
+    "cover_image": "https://picsum.photos/800/600?random=7",
+    "github_url": "https://github.com/user/project-7",
+    "demo_url": "https://demo-7.example.com",
+    "tags": [
+      "mobile",
+      "tools",
+      "productivity"
+    ],
+    "technologies": [
+      "Vue",
+      "Python",
+      "JavaScript"
+    ],
+    "views": 122,
+    "likes": 368,
+    "favorites": 174,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 8,
+    "title": "Project 8: Music App",
+    "slug": "project-8-music-app",
+    "description": "This is project 8. A useful tool for developers.",
+    "short_description": "Short description for project 8",
+    "cover_image": "https://picsum.photos/800/600?random=8",
+    "github_url": "https://github.com/user/project-8",
+    "demo_url": "https://demo-8.example.com",
+    "tags": [
+      "web",
+      "tools",
+      "development"
+    ],
+    "technologies": [
+      "React",
+      "JavaScript",
+      "Vue"
+    ],
+    "views": 5678,
+    "likes": 161,
+    "favorites": 182,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 9,
+    "title": "Project 9: Image Manager",
+    "slug": "project-9-image-manager",
+    "description": "This is project 9. A useful tool for developers.",
+    "short_description": "Short description for project 9",
+    "cover_image": "https://picsum.photos/800/600?random=9",
+    "github_url": "https://github.com/user/project-9",
+    "demo_url": "https://demo-9.example.com",
+    "tags": [
+      "mobile",
+      "development",
+      "desktop"
+    ],
+    "technologies": [
+      "Vue",
+      "TypeScript",
+      "Node.js"
+    ],
+    "views": 9768,
+    "likes": 113,
+    "favorites": 180,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 10,
+    "title": "Project 10: Image App",
+    "slug": "project-10-image-app",
+    "description": "This is project 10. A useful tool for developers.",
+    "short_description": "Short description for project 10",
+    "cover_image": "https://picsum.photos/800/600?random=10",
+    "github_url": "https://github.com/user/project-10",
+    "demo_url": "https://demo-10.example.com",
+    "tags": [
+      "productivity",
+      "development",
+      "desktop"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "Node.js"
+    ],
+    "views": 5793,
+    "likes": 299,
+    "favorites": 14,
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": 11,
+    "title": "Project 11: Code Manager",
+    "slug": "project-11-code-manager",
+    "description": "This is project 11. A useful tool for developers.",
+    "short_description": "Short description for project 11",
+    "cover_image": "https://picsum.photos/800/600?random=11",
+    "github_url": "https://github.com/user/project-11",
+    "demo_url": "https://demo-11.example.com",
+    "tags": [
+      "development",
+      "productivity",
+      "mobile"
+    ],
+    "technologies": [
+      "Node.js",
+      "TypeScript",
+      "Vue"
+    ],
+    "views": 5550,
+    "likes": 52,
+    "favorites": 198,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 12,
+    "title": "Project 12: Music App",
+    "slug": "project-12-music-app",
+    "description": "This is project 12. A useful tool for developers.",
+    "short_description": "Short description for project 12",
+    "cover_image": "https://picsum.photos/800/600?random=12",
+    "github_url": "https://github.com/user/project-12",
+    "demo_url": "https://demo-12.example.com",
+    "tags": [
+      "desktop",
+      "mobile",
+      "development"
+    ],
+    "technologies": [
+      "Node.js",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "views": 8244,
+    "likes": 365,
+    "favorites": 142,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 13,
+    "title": "Project 13: Code App",
+    "slug": "project-13-code-app",
+    "description": "This is project 13. A useful tool for developers.",
+    "short_description": "Short description for project 13",
+    "cover_image": "https://picsum.photos/800/600?random=13",
+    "github_url": "https://github.com/user/project-13",
+    "demo_url": "https://demo-13.example.com",
+    "tags": [
+      "desktop",
+      "mobile",
+      "web"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Vue",
+      "TypeScript"
+    ],
+    "views": 2967,
+    "likes": 202,
+    "favorites": 40,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 14,
+    "title": "Project 14: Code Tool",
+    "slug": "project-14-code-tool",
+    "description": "This is project 14. A useful tool for developers.",
+    "short_description": "Short description for project 14",
+    "cover_image": "https://picsum.photos/800/600?random=14",
+    "github_url": "https://github.com/user/project-14",
+    "demo_url": "https://demo-14.example.com",
+    "tags": [
+      "desktop",
+      "web",
+      "development"
+    ],
+    "technologies": [
+      "Python",
+      "Vue",
+      "TypeScript"
+    ],
+    "views": 847,
+    "likes": 380,
+    "favorites": 99,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 15,
+    "title": "Project 15: Data App",
+    "slug": "project-15-data-app",
+    "description": "This is project 15. A useful tool for developers.",
+    "short_description": "Short description for project 15",
+    "cover_image": "https://picsum.photos/800/600?random=15",
+    "github_url": "https://github.com/user/project-15",
+    "demo_url": "https://demo-15.example.com",
+    "tags": [
+      "mobile",
+      "web",
+      "desktop"
+    ],
+    "technologies": [
+      "JavaScript",
+      "TypeScript",
+      "Vue"
+    ],
+    "views": 9365,
+    "likes": 271,
+    "favorites": 85,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 16,
+    "title": "Project 16: Data Manager",
+    "slug": "project-16-data-manager",
+    "description": "This is project 16. A useful tool for developers.",
+    "short_description": "Short description for project 16",
+    "cover_image": "https://picsum.photos/800/600?random=16",
+    "github_url": "https://github.com/user/project-16",
+    "demo_url": "https://demo-16.example.com",
+    "tags": [
+      "desktop",
+      "productivity",
+      "tools"
+    ],
+    "technologies": [
+      "TypeScript",
+      "JavaScript",
+      "Vue"
+    ],
+    "views": 1259,
+    "likes": 131,
+    "favorites": 42,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 17,
+    "title": "Project 17: Music Manager",
+    "slug": "project-17-music-manager",
+    "description": "This is project 17. A useful tool for developers.",
+    "short_description": "Short description for project 17",
+    "cover_image": "https://picsum.photos/800/600?random=17",
+    "github_url": "https://github.com/user/project-17",
+    "demo_url": "https://demo-17.example.com",
+    "tags": [
+      "tools",
+      "mobile",
+      "web"
+    ],
+    "technologies": [
+      "Python",
+      "Node.js",
+      "JavaScript"
+    ],
+    "views": 6634,
+    "likes": 433,
+    "favorites": 129,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 18,
+    "title": "Project 18: Music App",
+    "slug": "project-18-music-app",
+    "description": "This is project 18. A useful tool for developers.",
+    "short_description": "Short description for project 18",
+    "cover_image": "https://picsum.photos/800/600?random=18",
+    "github_url": "https://github.com/user/project-18",
+    "demo_url": "https://demo-18.example.com",
+    "tags": [
+      "mobile",
+      "development",
+      "desktop"
+    ],
+    "technologies": [
+      "Python",
+      "React",
+      "JavaScript"
+    ],
+    "views": 7775,
+    "likes": 145,
+    "favorites": 7,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 19,
+    "title": "Project 19: Music Tool",
+    "slug": "project-19-music-tool",
+    "description": "This is project 19. A useful tool for developers.",
+    "short_description": "Short description for project 19",
+    "cover_image": "https://picsum.photos/800/600?random=19",
+    "github_url": "https://github.com/user/project-19",
+    "demo_url": "https://demo-19.example.com",
+    "tags": [
+      "development",
+      "tools",
+      "desktop"
+    ],
+    "technologies": [
+      "JavaScript",
+      "React",
+      "Python"
+    ],
+    "views": 1954,
+    "likes": 122,
+    "favorites": 119,
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": 20,
+    "title": "Project 20: Image App",
+    "slug": "project-20-image-app",
+    "description": "This is project 20. A useful tool for developers.",
+    "short_description": "Short description for project 20",
+    "cover_image": "https://picsum.photos/800/600?random=20",
+    "github_url": "https://github.com/user/project-20",
+    "demo_url": "https://demo-20.example.com",
+    "tags": [
+      "productivity",
+      "web",
+      "development"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "React"
+    ],
+    "views": 9768,
+    "likes": 225,
+    "favorites": 9,
+    "featured": false,
+    "published": true
+  }
+]
